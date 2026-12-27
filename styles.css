@@ -35,12 +35,14 @@ header {
     z-index: 1000;
 }
 
-/* Centered top navigation */
+/* Desktop navigation */
 .top-nav {
     display: flex;
     justify-content: center;
     align-items: center;
     padding: 10px 20px;
+    min-height: 50px;
+    position: relative;
 }
 
 .top-nav .name {
@@ -53,6 +55,7 @@ header {
 
 .top-nav nav ul {
     display: flex;
+    flex-direction: row;
     justify-content: center;
     align-items: center;
     list-style: none;
@@ -75,51 +78,48 @@ header {
     color: #f39c12;
 }
 
-/* Hide hamburger menu on desktop */
+/* Hide menu button on desktop */
 .menu-btn {
     display: none;
 }
-/* Hide the menu for mobile devices */
+
 /* Mobile navigation */
-@media (max-width: 768px) {
+@media screen and (max-width: 768px) {
 
     .top-nav {
         justify-content: flex-start;
-        min-height: 60px;
+        min-height: 50px;
         padding: 10px 15px;
     }
 
-    .top-nav nav {
-        position: static;
-        transform: none;
-        width: 100%;
-    }
-
-    .menu-btn {
-        display: block;
+    /* Hamburger button */
+    .top-nav .menu-btn {
+        display: block !important;
         position: absolute;
         top: 10px;
         left: 15px;
         color: #fff;
-        font-size: 1.5rem;
+        font-size: 25px;
         cursor: pointer;
-        z-index: 1001;
+        z-index: 1002;
     }
 
+    /* Hide navigation initially */
     .top-nav nav ul {
         display: none;
         flex-direction: column;
         align-items: flex-start;
         position: absolute;
-        top: 60px;
+        top: 100%;
         left: 0;
         width: 100%;
         background-color: #7f8c8d;
         padding: 10px 0;
         margin: 0;
-        z-index: 1000;
+        z-index: 1001;
     }
 
+    /* Show navigation when clicked */
     .top-nav nav ul.show {
         display: flex;
     }
@@ -129,7 +129,6 @@ header {
         padding-left: 25px;
     }
 }
-
 /* Footer styling */
 footer {
     background-color: #f4f4f9;
@@ -276,15 +275,6 @@ footer {
     text-decoration: underline;
     color: darkblue;
 }
-
-@media (max-width: 768px) {
-    header {
-        position: relative;
-    }
-
-    /* Keep the rest of your mobile navigation CSS here */
-}
-
 
 .education {
     padding: 2rem;
