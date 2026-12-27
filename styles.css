@@ -75,8 +75,11 @@ header {
     color: #f39c12;
 }
 
+/* Hide hamburger menu on desktop */
+.menu-btn {
+    display: none;
+}
 /* Hide the menu for mobile devices */
-/* Mobile navigation */
 /* Mobile navigation */
 @media (max-width: 768px) {
 
@@ -125,10 +128,6 @@ header {
         margin: 10px 0;
         padding-left: 25px;
     }
-}
-/* Hide hamburger menu on desktop */
-.menu-btn {
-    display: none;
 }
 
 /* Footer styling */
