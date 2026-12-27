@@ -38,26 +38,22 @@ header {
 /* Top navigation styling */
 .top-nav {
     display: flex;
-    justify-content: space-between;
+    justify-content: center;
     align-items: center;
     padding: 10px 20px;
 }
 
-.top-nav .name {
-    font-size: 1.5rem;
-    font-weight: bold;
-    color: #fff;
-    margin-left: 20px;
-}
-
 nav ul {
     display: flex;
+    justify-content: center;
+    align-items: center;
     list-style: none;
+    padding: 0;
+    margin: 0;
 }
 
 nav ul li {
-    margin-left: 20px;
-    margin-right: 20px;
+    margin: 0 20px;
 }
 
 nav ul li a {
@@ -68,7 +64,7 @@ nav ul li a {
 }
 
 nav ul li a:hover {
-    color: #f39c12; /* Highlight color on hover */
+    color: #f39c12;
 }
 
 /* Hide the menu for mobile devices */
