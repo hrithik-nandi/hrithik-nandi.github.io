@@ -35,7 +35,7 @@ header {
     z-index: 1000;
 }
 
-/* Top navigation styling */
+/* Centered top navigation */
 .top-nav {
     display: flex;
     justify-content: center;
@@ -43,7 +43,15 @@ header {
     padding: 10px 20px;
 }
 
-nav ul {
+.top-nav .name {
+    display: none;
+}
+
+.top-nav nav {
+    width: 100%;
+}
+
+.top-nav nav ul {
     display: flex;
     justify-content: center;
     align-items: center;
@@ -52,18 +60,18 @@ nav ul {
     margin: 0;
 }
 
-nav ul li {
+.top-nav nav ul li {
     margin: 0 20px;
 }
 
-nav ul li a {
+.top-nav nav ul li a {
     color: #fff;
     text-decoration: none;
     font-size: 1rem;
     transition: color 0.3s;
 }
 
-nav ul li a:hover {
+.top-nav nav ul li a:hover {
     color: #f39c12;
 }
 
